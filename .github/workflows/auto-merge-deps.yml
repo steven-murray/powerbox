@@ -1,5 +1,5 @@
 name: auto-merge dependencies and pre-commit updates
-on: pull_request_target
+on: pull_request
 
 permissions:
   contents: write
